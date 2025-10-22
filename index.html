@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dancan Mbaabu - Data Analyst Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Theme Toggle Button - Fixed position for easy access -->
+    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+        <svg class="sun-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <svg class="moon-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+    </button>
+
+    <!-- Navigation Bar - Sticky header with glassmorphism effect -->
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">DANCAN MBAABU</a>
+             <img src="/Assets/Dancan_1.jpg" alt="DM Logo" class="logo-img">
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#articles" class="nav-link">Articles</a>
+                <a href="#datasets" class="nav-link">Datasets</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section - Main landing area with animated background -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-image-wrapper">
+                <img src="/Assets/dancan_40.jpg" alt="Dancan Mbaabu - Data Analyst" class="hero-image">
+                <div class="hero-image-glow"></div>
+            </div>
+            <h1 class="hero-title">
+                <span class="hero-greeting">Hello, I am</span>
+                <span class="hero-name">DANCAN MBAABU</span>
+            </h1>
+            <p class="hero-subtitle">Data Analyst & Machine Learning Enthusiast</p>
+            <p class="hero-description">
+                
+I am a dedicated Data Analyst and Machine Learning enthusiast,
+skilled in transforming raw, unstructured data into clear, 
+actionable insights. With expertise in Python, 
+data visualization, and predictive modeling,
+I specialize in uncovering meaningful patterns, 
+that support evidence-based business decisions,
+improve efficiency, and inspire innovation through
+data-driven strategies.
+
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+            <div class="hero-scroll">
+                <span>Scroll to explore</span>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+            </div>
+        </div>
+    </section>
+    
+<!-- Start CV downlaod section -->
+<button id="download-button" class="download-btn">
+    <span class="button-text">Download Dancan's CV</span>
+    <span id="click-counter" class="counter">0</span>
+</button>
+
+<div id="contact-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <h2>Download Dancan's CV</h2>
+        <p>Please enter your details to receive Dancan's CV immediately.</p>
+        
+        <form id="download-form">
+            <input type="email" id="email-input" placeholder="Your Email Address" required>
+            <input type="tel" id="mobile-input" placeholder="Mobile Number (Optional)">
+            <button type="submit" id="submit-button">Submit & Download</button>
+        </form>
+    </div>
+</div>
+
+<div id="success-modal" class="modal">
+    <div class="modal-content success-content">
+        <h2>Success!</h2>
+        <p>Your CV is downloaded now. Check your downloads folder.</p>
+        <button class="close-btn">Close</button>
+    </div>
+</div>
+
+<a href="/Assets/CURRICULUM VITAE - DANCAN MBAABU.pdf" download id="actual-download-link" style="display: none;"></a>
+<script src="script.js"></script>
+
+<script src="script.js"></script>
+
+<!-- End CV downlaod section -->
+ 
+    <!-- About Section - Professional background and skills -->
+    <section id="about" class="about section">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <!-- Education Card -->
+                <div class="about-card glass-card">
+                    <div class="about-card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                            <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                        </svg>
+                    </div>
+                    <h3>Education</h3>
+                    <p>Graduate in Mathematics and Computer Science, specializing in Data Analysis and Data Science</p>
+                    <div style="background-color:#e0f2ff; padding:20px; border-radius:10px; max-width:700px; margin:20px 0; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+    <h3 style="color:#1E3A8A; margin-bottom:15px;"></h3>
+    
+    <div style="margin-bottom:15px;">
+        <strong>BSc. Mathematics and Computer Science (Applied Mathematics)</strong>
+        <p>Taita Taveta University,2024</p>
+    </div>
+
+    <div style="margin-bottom:15px;">
+        <strong>Diploma in Mathematics</strong>
+        <p>Alison University, 2019</p>
+    </div>
+
+    <div style="margin-bottom:15px;">
+        <strong>Certificate in Criminology and Justice</strong>
+        <p>Alison University, 2019</p>
+    </div>
+
+    <div style="margin-bottom:15px;">
+        <strong>High School Education</strong>
+        <p>Mutewa Highschool,2018</p>
+    </div>
+
+    <div style="margin-bottom:15px;">
+        <strong>Primary School Education</strong>
+        <p>Mutewa Pry School,2014</p>
+    </div>
+</div>
+
+                </div>
+                <!-- Technical Skills Card -->
+                <div class="about-card glass-card">
+                    <div class="about-card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Technical Skills</h3>
+                    <p>Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Jupyter Notebook, SQL</p>
+                    <div style="background-color:#e0f2ff; padding:20px; border-radius:10px; max-width:700px; margin:20px 0; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+    <h3 style="color:#1E3A8A; margin-bottom:15px;"></h3>
+    
+    <div style="margin-bottom:10px;">
+        <strong>Python:</strong> A versatile programming language used for data analysis and automation. Ideal for scripting and building analytical models.
+    </div>
+    
+    <div style="margin-bottom:10px;">
+        <strong>Pandas:</strong> Library for data manipulation and analysis. Makes handling large datasets fast and efficient.
+    </div>
+    
+    <div style="margin-bottom:10px;">
+        <strong>NumPy:</strong> Supports numerical computing with arrays and matrices. Useful for fast mathematical operations.
+    </div>
+    
+    <div style="margin-bottom:10px;">
+        <strong>Matplotlib:</strong> Library for creating static visualizations. Helps in plotting graphs and charts for data interpretation.
+    </div>
+    
+    <div style="margin-bottom:10px;">
+        <strong>Seaborn:</strong> Statistical data visualization library. Builds on Matplotlib to create attractive charts quickly.
+    </div>
+    
+    <div style="margin-bottom:10px;">
+        <strong>Scikit-learn:</strong> Machine learning library for Python. Provides tools for modeling, prediction, and data preprocessing.
+    </div>
+    
+    <div style="margin-bottom:10px;">
+        <strong>Jupyter Notebook:</strong> Interactive coding environment. Allows running code and visualizing results inline.
+    </div>
+    
+    <div style="margin-bottom:10px;">
+        <strong>SQL:</strong> Language for managing and querying databases. Enables extraction and analysis of structured data efficiently.
+    </div>
+</div>
+
+                </div>
+                <!-- Expertise Card -->
+                <div class="about-card glass-card">
+                    <div class="about-card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                            <path d="M2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                        </svg>
+                    </div>
+                    <h3>Expertise</h3>
+                    <p>Data Visualization, Machine Learning, Statistical Analysis, Predictive Modeling, ETL Processes</p>
+                    <div style="background-color:#e0f2ff; padding:20px; border-radius:10px; max-width:700px; margin:20px 0; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+    <h3 style="color:#1E3A8A; margin-bottom:15px;">Advanced Data Skills</h3>
+    
+    <div style="margin-bottom:10px;">
+        <strong>Data Visualization:</strong> The art of representing data visually using charts and graphs. Helps communicate insights clearly to stakeholders.
+    </div>
+    
+    <div style="margin-bottom:10px;">
+        <strong>Machine Learning:</strong> Techniques that enable systems to learn patterns from data. Useful for predictions, classification, and automation.
+    </div>
+    
+    <div style="margin-bottom:10px;">
+        <strong>Statistical Analysis:</strong> Application of statistical methods to interpret data. Helps identify trends, relationships, and make informed decisions.
+    </div>
+    
+    <div style="margin-bottom:10px;">
+        <strong>Predictive Modeling:</strong> Using historical data to forecast future outcomes. Supports strategic planning and business decision-making.
+    </div>
+    
+    <div style="margin-bottom:10px;">
+        <strong>ETL Processes:</strong> Extract, Transform, Load workflows for handling data. Ensures data is clean, structured, and ready for analysis.
+    </div>
+</div>
+
+                </div>
+            </div>
+            
+            <!-- start- core - competencies Bars -->
+            <div class="skills-section">
+                <h3 class="skills-title">Core Competencies</h3>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Python & Data Analysis</span>
+                            <span class="skill-percentage">95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Machine Learning</span>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Data Visualization</span>
+                            <span class="skill-percentage">92%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 92%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Statistical Analysis</span>
+                            <span class="skill-percentage">88%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 88%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div style="background-color:#e0f2ff; padding:20px; border-radius:10px; max-width:700px; margin:20px auto; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+    <h3 style="color:#1E3A8A; margin-bottom:15px; text-align:center;">Core Values</h3>
+    
+    <div style="margin-bottom:10px;">
+        <strong>Integrity:</strong> I maintain honesty and transparency in all tasks. Ensuring ethical standards in data handling and reporting.
+    </div>
+    
+    <div style="margin-bottom:10px;">
+        <strong>Continuous Learning:</strong> Committed to upskilling and staying updated with new technologies. Adapting to emerging trends in data science and IT.
+    </div>
+    
+    <div style="margin-bottom:10px;">
+        <strong>Analytical Thinking:</strong> Skilled at examining complex data to derive actionable insights. Focused on problem-solving and informed decision-making.
+    </div>
+    
+    <div style="margin-bottom:10px;">
+        <strong>Collaboration:</strong> Works effectively in teams and values shared success. Supports colleagues in achieving common goals.
+    </div>
+    
+    <div style="margin-bottom:10px;">
+        <strong>Professionalism:</strong> Delivers high-quality work and respects timelines. Maintains a positive and accountable work ethic.
+    </div>
+    
+    <div style="margin-bottom:10px;">
+        <strong>Innovation:</strong> Enjoys designing solutions and improving processes. Applies creative thinking to solve real-life problems.
+    </div>
+</div>
+
+
+
+    
+        <!-- End  core - competencies Bars -->
+    </section>
+
+    <!-- Projects Section - Portfolio showcase -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">Showcasing real-world data analysis and machine learning solutions</p>
+            
+            <div class="projects-grid">
+                <!-- Featured Project - Takes full width -->
+                <div class="project-card glass-card project-large">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1587401511935-a7f87afadf2f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTAwNDR8MHwxfHNlYXJjaHwxfHxkYXRhJTIwdmlzdWFsaXphdGlvbiUyMGRhc2hib2FyZCUyMGFuYWx5dGljcyUyMGNoYXJ0c3xlbnwwfDB8fGJsdWV8MTc2MDM1NjcyOHww&ixlib=rb-4.1.0&q=85" alt="Mobile Transactions EDA - KOBU Agency on Unsplash" style="width: 100%; height: 100%; object-fit: cover;">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">View Details →</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Mobile Transactions Analysis</h3>
+                        <p>Comprehensive exploratory data analysis on mobile transaction patterns, identifying key trends and anomalies in payment behaviors.</p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Pandas</span>
+                            <span class="tag">Matplotlib</span>
+                            <span class="tag">EDA</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1660020619062-70b16c44bf0f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTAwNDR8MHwxfHNlYXJjaHw1fHxkYXRhJTIwdmlzdWFsaXphdGlvbiUyMGRhc2hib2FyZCUyMGFuYWx5dGljcyUyMGNoYXJ0c3xlbnwwfDB8fGJsdWV8MTc2MDM1NjcyOHww&ixlib=rb-4.1.0&q=85" alt="IRCAP Platform - 2H Media on Unsplash" style="width: 100%; height: 100%; object-fit: cover;">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">View Details →</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>IRCAP Platform</h3>
+                        <p>Intelligent Revenue Collection Analytics Platform for optimizing tax collection and revenue forecasting.</p>
+                        <div class="project-tags">
+                            <span class="tag">Analytics</span>
+                            <span class="tag">Dashboard</span>
+                            <span class="tag">BI</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- End Project Card 2-->
+
+                <!-- Start Project Card 3 -->
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1614064745091-88275f86c5ef?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTAwNDR8MHwxfHNlYXJjaHwzfHxtb25pdG9yaW5nJTIwZGV0ZWN0aW9uJTIwbmV0d29yayUyMHNlY3VyaXR5JTIwZGF0YXxlbnwwfDB8fHJlZHwxNzYwMzU2NzI4fDA&ixlib=rb-4.1.0&q=85" alt="Anomaly Detection - FlyD on Unsplash" style="width: 100%; height: 100%; object-fit: cover;">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">View Details →</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Real-time Anomaly Detection</h3>
+                        <p>Advanced system for detecting anomalies in VAT data streams using machine learning algorithms.</p>
+                        <div class="project-tags">
+                            <span class="tag">ML</span>
+                            <span class="tag">Real-time</span>
+                            <span class="tag">Detection</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- End Project Card 3 -->
+                
+                <!-- Start Project Card 4 -->
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1717501218390-6b59431c9284?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTAwNDR8MHwxfHNlYXJjaHwyfHxhcnRpZmljaWFsJTIwaW50ZWxsaWdlbmNlJTIwbWFjaGluZSUyMGxlYXJuaW5nJTIwdGVjaG5vbG9neSUyMG5ldXJhbCUyMG5ldHdvcmt8ZW58MHwwfHxwdXJwbGV8MTc2MDM1NjcyOHww&ixlib=rb-4.1.0&q=85" alt="AI Fraud Detection - Google DeepMind on Unsplash" style="width: 100%; height: 100%; object-fit: cover;">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">View Details →</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Agentic AI Fraud Detection</h3>
+                        <p>Intelligent multi-agent system leveraging AI to identify and prevent fraudulent activities in financial transactions.</p>
+                        <div class="project-tags">
+                            <span class="tag">AI</span>
+                            <span class="tag">Fraud Detection</span>
+                            <span class="tag">Neural Networks</span>
+                        </div>
+                    </div>
+                </div>
+                 <!--end Project Card 4 -->
+
+                <!-- Start Project Card 5 -->
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1717501218390-6b59431c9284?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTAwNDR8MHwxfHNlYXJjaHwyfHxhcnRpZmljaWFsJTIwaW50ZWxsaWdlbmNlJTIwbWFjaGluZSUyMGxlYXJuaW5nJTIwdGVjaG5vbG9neSUyMG5ldXJhbCUyMG5ldHdvcmt8ZW58MHwwfHxwdXJwbGV8MTc2MDM1NjcyOHww&ixlib=rb-4.1.0&q=85" alt="AI Fraud Detection - Google DeepMind on Unsplash" style="width: 100%; height: 100%; object-fit: cover;">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">View Details →</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Agentic AI Fraud Detection</h3>
+                        <p>Intelligent multi-agent system leveraging AI to identify and prevent fraudulent activities in financial transactions.</p>
+                        <div class="project-tags">
+                            <span class="tag">AI</span>
+                            <span class="tag">Fraud Detection</span>
+                            <span class="tag">Neural Networks</span>
+                        </div>
+                    </div>
+                    <!--End Project Card 5 -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles Section - Blog and tutorials -->
+    <section id="articles" class="articles section">
+        <div class="container">
+            <h2 class="section-title">Latest Articles</h2>
+            <p class="section-subtitle">Insights and tutorials on data science and analytics</p>
+            
+            <div class="articles-grid">
+                <!-- Featured Article -->
+                <div class="article-featured glass-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1593720219128-218edc93bdc0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTAwNDR8MHwxfHNlYXJjaHwyfHxwcm9ncmFtbWluZyUyMGNvZGUlMjBweXRob24lMjBkYXRhJTIwc2NpZW5jZSUyMHdvcmtzcGFjZXxlbnwwfDB8fGJsdWV8MTc2MDM1NjcyOHww&ixlib=rb-4.1.0&q=85" alt="Featured Article - Ferenc Almasi on Unsplash" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="article-content">
+                        <span class="article-badge">Featured</span>
+                        <h3>Advanced Python Techniques for Data Analysis</h3>
+                        <p>Explore powerful Python libraries and techniques that can transform your data analysis workflow and boost productivity.</p>
+                        <div class="article-meta">
+                            <span class="article-date">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                8 min read
+                            </span>
+                            <span class="article-category">Tutorial</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article Card 1 -->
+                <div class="article-card glass-card">
+                    <h4>Machine Learning Model Deployment Best Practices</h4>
+                    <p>Learn how to deploy your ML models to production with confidence and reliability.</p>
+                    <div class="article-meta">
+                        <span class="article-date">5 min read</span>
+                        <span class="article-category">Guide</span>
+                    </div>
+                </div>
+
+                <!-- Article Card 2 -->
+                <div class="article-card glass-card">
+                    <h4>Data Visualization: Telling Stories with Charts</h4>
+                    <p>Master the art of creating compelling visualizations that communicate insights effectively.</p>
+                    <div class="article-meta">
+                        <span class="article-date">6 min read</span>
+                        <span class="article-category">Design</span>
+                    </div>
+                </div>
+
+                <!-- Article Card 3 -->
+                <div class="article-card glass-card">
+                    <h4>Understanding Statistical Significance in A/B Testing</h4>
+                    <p>A comprehensive guide to interpreting statistical results in experimental design.</p>
+                    <div class="article-meta">
+                        <span class="article-date">7 min read</span>
+                        <span class="article-category">Statistics</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- DATASETS -->
+     <section id="datasets" class="datasets section">
+  <div class="container">
+    <h2 class="section-title">Datasets</h2>
+    <p class="section-subtitle">Explore and download datasets I’ve used in analytics and machine learning projects.</p>
+
+    <div class="dataset-grid">
+      <!-- Dataset Card 1 -->
+      <div class="dataset-card glass-card">
+        <div class="dataset-info">
+          <h3>Mobile Transactions Dataset</h3>
+          <p>A synthetic dataset containing 200 rows × 20 columns of mobile financial transactions, ideal for fraud detection and EDA.</p>
+          <div class="dataset-format">
+            <span class="format">Formats:</span>
+            <button class="format-btn">CSV</button>
+            <button class="format-btn">XLSX</button>
+          </div>
+        </div>
+        <div class="dataset-actions">
+          <button class="download-btn" data-file="mobile_transactions.csv">⬇ Download</button>
+          <span class="download-count" id="count-mobile">0 Downloads</span>
+        </div>
+      </div>
+
+      <!-- Dataset Card 2 -->
+      <div class="dataset-card glass-card">
+        <div class="dataset-info">
+          <h3>Customer Churn Dataset</h3>
+          <p>Simulated telco customer churn dataset used for predictive analytics and classification tasks.</p>
+          <div class="dataset-format">
+            <span class="format">Formats:</span>
+            <button class="format-btn">CSV</button>
+            <button class="format-btn">JSON</button>
+          </div>
+        </div>
+        <div class="dataset-actions">
+          <button class="download-btn" data-file="customer_churn.csv">⬇ Download</button>
+          <span class="download-count" id="count-churn">0 Downloads</span>
+        </div>
+      </div>
+
+      <!-- Dataset Card 3 -->
+      <div class="dataset-card glass-card">
+        <div class="dataset-info">
+          <h3>Sales and Profit Dataset</h3>
+          <p>Dataset showing regional sales performance, revenue, and profit margins over time.</p>
+          <div class="dataset-format">
+            <span class="format">Formats:</span>
+            <button class="format-btn">CSV</button>
+            <button class="format-btn">Excel</button>
+          </div>
+        </div>
+        <div class="dataset-actions">
+          <button class="download-btn" data-file="sales_profit.csv">⬇ Download</button>
+          <span class="download-count" id="count-sales">0 Downloads</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- startContact -->
+<section id="contact" class="contact-section" style="display: flex; gap: 30px; align-items: flex-start; padding: 40px 20px;">
+
+  <!-- Map / Location Bar on the left -->
+  <div style="flex: 1; min-width: 300px;">
+    <h3>Our Location</h3>
+    <p>Nairobi, Kenya</p>
+    <!-- Google Maps embed -->
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1994.123456!2d36.8219!3d-1.2921!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f10a0a0a0a0a0%3A0xabcdef1234567890!2sNairobi%2C%20Kenya!5e0!3m2!1sen!2sus!4v1690000000000!5m2!1sen!2sus"
+      width="100%"
+      height="350"
+      style="border:0; border-radius: 8px;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+
+  <!-- Existing Contact Form (right) -->
+  <div style="flex: 1; min-width: 300px;">
+    <h2>Contact Me</h2>
+    <p>
+      <strong>Make your data to be impactful reality. Have a question, opportunity, or project in mind? I would love to hear from you. Let us connect to transform your datasets into valuable assets.</strong>
+    </p>
+
+    <form
+      action="https://formspree.io/f/mdkwjekb"
+      method="POST"
+      class="contact-form"
+      id="contact-form"
+    >
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Your email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Mobile Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="Your phone number" required>
+      </div>
+
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" placeholder="Message subject" required>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+      </div>
+
+      <button type="submit" class="send-btn">Send Message</button>
+      <p id="form-status" class="form-status"></p>
+    </form>
+  </div>
+
+</section>
+
+ 
+<!--end  Contact Section -->
+
+<footer>
+  <div class="footer-container">
+    <p>&copy; 2025 Dancan Mbaabu | Data Analyst Portfolio</p>
+    <p>Made with ❤️ in Kenya</p>
+  <div class="footer-links" style="text-align:center; margin-top:20px;">
+  <a href="#contact" 
+     style="display:inline-block; background-color:#0078ff; color:white; text-decoration:none; 
+            padding:10px 18px; border-radius:6px; margin:5px; font-weight:bold; 
+            transition:background-color 0.3s;">
+    Contact
+  </a>
+  
+  <a href="https://www.linkedin.com/in/dancan-mbaabu-168742369/" target="_blank"
+     style="display:inline-block; background-color:#0a66c2; color:white; text-decoration:none; 
+            padding:10px 18px; border-radius:6px; margin:5px; font-weight:bold; 
+            transition:background-color 0.3s;">
+    LinkedIn
+  </a>
+  
+  <a href="https://github.com/dancan123" target="_blank"
+     style="display:inline-block; background-color:#333; color:white; text-decoration:none; 
+            padding:10px 18px; border-radius:6px; margin:5px; font-weight:bold; 
+            transition:background-color 0.3s;">
+    GitHub
+  </a>
+</div>
+
+  </div>
+</footer>
+
+
+</body> 
+</html>
